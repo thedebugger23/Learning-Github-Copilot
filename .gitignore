@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/Learning-Github-Copilot/FileContentIndex/a0e410f7-f205-49ad-b42c-b341f9998a89.vsidx
+/.vs/Learning-Github-Copilot/FileContentIndex/a5f78381-793b-40c9-878b-c7c3c2af151b.vsidx
+/.vs/Learning-Github-Copilot/FileContentIndex/ccf9add1-2744-4446-a00e-2907e8c8e032.vsidx
+/.vs/Learning-Github-Copilot/FileContentIndex/6bae3661-d269-47c3-a8e1-0c60ddfa9340.vsidx
+*.sqlite-journal
+*.vsidx
+*.wsuo
+/.vs/Learning-Github-Copilot/v18/DocumentLayout.backup.json
+/.vs/Learning-Github-Copilot/v18/DocumentLayout.json
+*.sqlite
