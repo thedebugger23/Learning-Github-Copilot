@@ -27,7 +27,7 @@ class Mahindra(Car):
 
     # create a method get_showroom that returns the showroom name for Mahindra cars
     def get_showroom(self):
-        return "Mahindra Showroom"
+        return ["Mumbai", "Pune", "Hyderabad"]
 
 class Tata(Car):
     # create a constructor for Tata class that takes model and cost as parameters and initializes the parent class
@@ -40,7 +40,7 @@ class Tata(Car):
 
     # create a method get_showroom that returns the showroom name for Tata cars
     def get_showroom(self):
-        return "Tata Showroom"
+        return ["Mumbai", "Delhi", "Chennai"]
 
 if __name__ == "__main__":
     cars = [Mahindra("XUV500", 1500000), Tata("Nexon", 1200000)]
