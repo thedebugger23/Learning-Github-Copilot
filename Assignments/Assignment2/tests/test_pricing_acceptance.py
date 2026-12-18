@@ -29,26 +29,6 @@ def test_negative_units_rejected(calc):
 def test_returns_decimal(calc):
     assert isinstance(calc(10), Decimal)
 
-from decimal import Decimal, ROUND_HALF_UP
-
-TIERS = [(100, Decimal("10")), (500, Decimal("8")), (None, Decimal("6"))]
-DISCOUNT_THRESHOLD = Decimal("3000")
-DISCOUNT_RATE = Decimal("0.10")
-
-def calculate_price(units: int) -> Decimal:
-    if units < 0:
-        raise ValueError("units must be non-negative")
-    total = Decimal("0")
-    lower = 0
-
-    for upper, rate in TIERS:
-        if units <= lower:
-            break
-        top = units if upper is None else min(units, upper)
-        total += (top - lower) * rate
-        lower = top
-
-    if units >= DISCOUNT_THRESHOLD:
-        total -= total * DISCOUNT_RATE
-
-    return total.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+@pytest.mark.parametrize("units,expected", CASES)
+def test_price(calc, units, expected):
+    assert calc(units) == Decimal(expected)
